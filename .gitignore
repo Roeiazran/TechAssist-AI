@@ -1,0 +1,8 @@
+# macOS folder metadata
+.DS_Store
+
+# Python bytecode cache (created automatically whenever the code runs)
+__pycache__/
+
+# Local instructions for Claude Code (not published)
+CLAUDE.md
