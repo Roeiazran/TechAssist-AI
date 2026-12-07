@@ -44,6 +44,4 @@ Add structured JSON logging with a correlation id, a timing context manager per 
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

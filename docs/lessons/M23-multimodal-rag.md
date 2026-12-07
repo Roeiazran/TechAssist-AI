@@ -43,6 +43,4 @@ Extend `ask()` to accept an optional screenshot: facts → enriched query → no
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

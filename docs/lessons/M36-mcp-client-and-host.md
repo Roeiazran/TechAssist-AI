@@ -46,6 +46,4 @@ Write in-memory client tests for the server, then make the LangGraph graph call 
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

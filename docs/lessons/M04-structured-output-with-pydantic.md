@@ -48,6 +48,4 @@ Define `Triage` (category from a closed list, severity low/medium/high/critical,
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

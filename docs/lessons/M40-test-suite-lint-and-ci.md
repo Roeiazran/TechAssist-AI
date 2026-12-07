@@ -44,6 +44,4 @@ Organise all tests, add ruff (config you write and understand), and create a Git
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

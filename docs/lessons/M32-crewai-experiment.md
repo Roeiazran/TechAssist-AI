@@ -45,6 +45,4 @@ In `experiments/crewai/`, build a two-agent crew (triager and KB answerer) using
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

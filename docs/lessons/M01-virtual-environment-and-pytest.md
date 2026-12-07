@@ -51,6 +51,4 @@ Create a virtual environment, install `pytest`, and record it in `requirements.t
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

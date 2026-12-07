@@ -43,6 +43,4 @@ Add injection cases to the gold set and verify that `ask()` treats source text a
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

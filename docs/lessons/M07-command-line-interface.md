@@ -47,6 +47,4 @@ Add `python -m techassist.cli triage "<text>"` (and reading from stdin with `-`)
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

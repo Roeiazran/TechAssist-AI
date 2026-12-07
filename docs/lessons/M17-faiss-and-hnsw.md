@@ -44,6 +44,4 @@ In `experiments/faiss_benchmark.py`, index the same embeddings in FAISS Flat and
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

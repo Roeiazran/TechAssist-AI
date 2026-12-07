@@ -46,6 +46,4 @@ Build a support graph: `triage → route → retrieve → answer`, with a condit
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

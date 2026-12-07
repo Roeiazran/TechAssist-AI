@@ -47,6 +47,4 @@ Implement `ask(question) -> Answer`: retrieve top-k with a threshold, build the 
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

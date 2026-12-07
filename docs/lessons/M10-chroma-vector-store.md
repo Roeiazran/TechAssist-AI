@@ -47,6 +47,4 @@ Define `VectorStorePort` (`upsert`, `search(vector, k, where)`, `delete_document
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

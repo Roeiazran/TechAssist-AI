@@ -50,6 +50,4 @@ Re-implement the triage call as an LCEL chain (`ChatPromptTemplate | chat model 
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

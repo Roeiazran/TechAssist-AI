@@ -43,6 +43,4 @@ Implement `diagnose(question, log=None)`: a manual loop that sends tool results 
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

@@ -39,6 +39,4 @@ In `experiments/beeai/`, build the same small agent with BeeAI, then write a sho
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

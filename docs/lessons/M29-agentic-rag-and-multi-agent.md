@@ -42,6 +42,4 @@ Add a grade-and-rewrite loop (at most one rewrite) to the graph, and route betwe
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

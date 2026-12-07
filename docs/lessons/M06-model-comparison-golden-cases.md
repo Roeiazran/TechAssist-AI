@@ -46,6 +46,4 @@ Write a small script that runs the golden tickets against two or three local mod
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

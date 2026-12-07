@@ -46,6 +46,4 @@ Add a `propose_ticket` tool that only creates pending proposals, and `approve` /
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

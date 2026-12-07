@@ -43,6 +43,4 @@ Add two retrieval strategies behind a `retriever` setting: MMR (your own impleme
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

@@ -41,6 +41,4 @@ Implement an orchestrator-workers branch for multi-topic questions (a planner wi
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

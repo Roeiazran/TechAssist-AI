@@ -46,6 +46,4 @@ Implement a `UsageGuard` used by every live call: input and output limits, a `TE
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

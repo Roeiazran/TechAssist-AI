@@ -44,6 +44,4 @@ Add `transcribe(audio_path) -> str` (Whisper, local) behind a `SpeechPort`, then
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

@@ -45,6 +45,4 @@ Write a Dockerfile that runs the app in demo mode as a non-root user, and a depl
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

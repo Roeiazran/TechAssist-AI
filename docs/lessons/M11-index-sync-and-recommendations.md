@@ -44,6 +44,4 @@ Implement `sync_index(folder)`: compute new, changed and removed chunks by id an
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

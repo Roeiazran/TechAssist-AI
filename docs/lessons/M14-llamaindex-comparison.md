@@ -40,6 +40,4 @@ In `experiments/llamaindex_rag.py`, build the same pipeline with LlamaIndex (loc
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

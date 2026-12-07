@@ -47,6 +47,4 @@ Implement a `VisionPort` with a local vision model through Ollama returning `Scr
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

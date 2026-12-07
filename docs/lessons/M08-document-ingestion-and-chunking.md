@@ -49,6 +49,4 @@ Implement `ingest(folder) -> list[Chunk]` with `Document`/`Chunk` dataclasses ca
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

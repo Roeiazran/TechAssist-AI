@@ -51,6 +51,4 @@ Create `techassist_mcp` with FastMCP: a `search_kb` tool (k capped server-side),
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

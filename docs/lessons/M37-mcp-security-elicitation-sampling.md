@@ -45,6 +45,4 @@ Expose `propose_ticket` through the MCP server, require user approval in the hos
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

@@ -43,6 +43,4 @@ Create a synthetic `tickets` SQLite table and two tools: `get_ticket_status(tick
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

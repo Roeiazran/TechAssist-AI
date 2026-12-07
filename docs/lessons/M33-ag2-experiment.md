@@ -43,6 +43,4 @@ In `experiments/ag2/`, build a two-agent conversation with `search_kb` registere
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

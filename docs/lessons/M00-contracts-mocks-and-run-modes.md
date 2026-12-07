@@ -1,6 +1,6 @@
 # M00 — Contracts, mock adapters and run-mode selection
 
-**Status:** In progress  **Estimated duration:** 1 day (~3 h)
+**Status:** Completed  **Estimated duration:** 1 day (~3 h)
 
 ## Learning topics
 
@@ -39,12 +39,12 @@ Create the `techassist` package: a small error hierarchy; `LLMPort` with `Genera
 ## Acceptance criteria
 
 - [x] `python3 -c "import techassist, techassist.ports, techassist.adapters.mock; print('ok')"` prints `ok`.
-- [ ] `QuotaExceeded` and `ProviderUnavailable` are subclasses of `ProviderError`.
-- [ ] `MockLLM` returns a `GenerationResult` whose text starts with `[SIMULATED]` and has `simulated=True`.
-- [ ] The same request gives an equal result twice; the same text gives the same vector even across separate `python3` runs.
-- [ ] `TECHASSIST_MODE` unset → mocks; `ibm_cloud`, `demo` or `local` → a clear error, never a mock answer.
-- [ ] `python3 check_m0.py` exits with code 0, with no network and no keys.
-- [ ] Only the mode-selection function imports adapters; everything else imports from `techassist.ports`.
+- [x] `QuotaExceeded` and `ProviderUnavailable` are subclasses of `ProviderError`.
+- [x] `MockLLM` returns a `GenerationResult` whose text starts with `[SIMULATED]` and has `simulated=True`.
+- [x] The same request gives an equal result twice; the same text gives the same vector even across separate `python3` runs.
+- [x] `TECHASSIST_MODE` unset → mocks; `ibm_cloud`, `demo` or `local` → a clear error, never a mock answer.
+- [x] `python3 check_m0.py` exits with code 0, with no network and no keys.
+- [x] Only the mode-selection function imports adapters; everything else imports from `techassist.ports`.
 
 ## Learning resources
 
@@ -61,7 +61,7 @@ Create the `techassist` package: a small error hierarchy; `LLMPort` with `Genera
 ## Personal notes
 
 **Topics studied:**
-
-**Learning assessment (ChatGPT):**
+Packages and modules; custom exception hierarchies; `@dataclass(frozen=True)`; `typing.Protocol` and `@runtime_checkable`; `enum.Enum`; `os.environ.get`; `hashlib.sha256` vs `hash()`; `assert`, `try/except/else/finally` and process exit codes; docstrings (PEP 257) and PEP 8 style.
 
 **Areas for practical reinforcement:**
+Exception control flow; structural typing; Enum conversion; deterministic hashing; module loading.

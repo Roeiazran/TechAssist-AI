@@ -44,6 +44,4 @@ Add a ReAct-style answer node that can call the M24–M26 tools, and a one-round
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

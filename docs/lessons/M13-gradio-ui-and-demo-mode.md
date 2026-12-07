@@ -44,6 +44,4 @@ Build a local Gradio app: a question box → `ask()` → answer, citations and a
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

@@ -41,6 +41,4 @@ Extend the gold set with expected and forbidden tools per question, compute tool
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

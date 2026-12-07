@@ -45,6 +45,4 @@ Create two read-only tools: `search_kb(query, k)` (wrapping your retrieval, k ca
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

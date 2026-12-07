@@ -47,6 +47,4 @@ Create a triage prompt template (category, severity, one-line summary) in three 
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

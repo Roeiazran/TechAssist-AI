@@ -41,6 +41,4 @@ Write the README, a short decisions section (or ADR files), the evaluation evide
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

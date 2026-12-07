@@ -42,6 +42,4 @@ Add parent-document retrieval (chunk → section) and a self-query step whose ge
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

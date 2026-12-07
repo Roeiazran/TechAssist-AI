@@ -46,6 +46,4 @@ Implement a `SentenceTransformerEmbeddings` adapter (an `EmbeddingPort`) and a b
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

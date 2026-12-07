@@ -46,6 +46,4 @@ Create `evaluation/gold_v1.jsonl` (15–20 items), and a script that runs each r
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**

@@ -53,6 +53,4 @@ Implement `OllamaLLM` (an `LLMPort` adapter) that calls the local Ollama HTTP AP
 
 **Topics studied:**
 
-**Learning assessment (ChatGPT):**
-
 **Areas for practical reinforcement:**
