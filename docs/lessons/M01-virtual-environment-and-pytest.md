@@ -1,6 +1,6 @@
 # M01 — Virtual environment, dependencies and unit tests with pytest
 
-**Status:** Not started  **Estimated duration:** 1 day (~3 h)
+**Status:** Completed  **Estimated duration:** 1 day (~3 h)
 
 ## Learning topics
 
@@ -32,11 +32,11 @@ Create a virtual environment, install `pytest`, and record it in `requirements.t
 
 ## Acceptance criteria
 
-- [ ] `.venv/` exists and is git-ignored; `requirements.txt` lists pinned versions.
-- [ ] `python -m pytest` passes with no network and no keys.
-- [ ] The contract test is parametrised over an adapter list, so adding an adapter later means adding one entry.
-- [ ] Config tests cover default `mock`, an unknown mode, and an unimplemented mode, all via `monkeypatch`.
-- [ ] Breaking `MockLLM` on purpose makes a test fail with a readable message.
+- [x] `.venv/` exists and is git-ignored; `requirements.txt` lists pinned versions.
+- [x] `python -m pytest` passes with no network and no keys.
+- [x] The contract test is parametrised over an adapter list, so adding an adapter later means adding one entry.
+- [x] Config tests cover default `mock`, an unknown mode, and an unimplemented mode, all via `monkeypatch`.
+- [x] Breaking `MockLLM` on purpose makes a test fail with a readable message.
 
 ## Learning resources
 
@@ -50,5 +50,17 @@ Create a virtual environment, install `pytest`, and record it in `requirements.t
 ## Personal notes
 
 **Topics studied:**
+- Dependency isolation, version pinning, and reproducibility.
+- Python virtual environments, activation, and interpreter isolation.
+- Dependency management using pip, pip freeze, and requirements.txt.
+- Unit testing, integration testing, regression testing, and test isolation.
+- Pytest discovery, assertions, exception testing, and exit codes.
+- Fixtures, dependency injection, fixture scopes, setup, teardown, and fixture dependencies.
+- Parametrized tests and their advantages over loop-based testing.
+- Structural and behavioral contracts.
+- Contract testing in relation to Abstraction, LSP, OCP, and regression testing.
+- Environment variable manipulation using monkeypatch.setenv and monkeypatch.delenv.
+- Environment variable restoration, missing versus empty values, and import-time versus call-time evaluation.
 
 **Areas for practical reinforcement:**
+- Distinguish direct, transitive, runtime, and development dependencies.

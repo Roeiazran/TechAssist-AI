@@ -6,3 +6,6 @@ __pycache__/
 
 # Local instructions for Claude Code (not published)
 CLAUDE.md
+
+# Virtual environment (machine-specific; rebuilt from requirements.txt)
+.venv/
